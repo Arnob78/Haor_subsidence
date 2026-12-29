@@ -1,0 +1,30 @@
+Sentinel-1, Jamalganj (Bangladesh haor). + = up, - = down, relative to the middle of all steady cells.
+T041A: 12157 steady cells, 163 dates 20141101-20261129, typical error 0.16 mm/year
+   within  2 km of Jamalganj:   641 cells, middle +0.21, 10-90% -3.7 to +2.1 mm/year (relative to all cells)
+   within  5 km of Jamalganj:  1263 cells, middle +0.23, 10-90% -3.8 to +2.8 mm/year (relative to all cells)
+   within 12 km of Jamalganj:  3683 cells, middle +0.47, 10-90% -4.3 to +3.4 mm/year (relative to all cells)
+   first half against second half of the years: correlation 0.81, spread 3.0 and 3.5 mm/year
+T150D: 10974 steady cells, 148 dates 20141108-20261124, typical error 0.10 mm/year
+   within  2 km of Jamalganj:   669 cells, middle +0.68, 10-90% -2.2 to +2.9 mm/year (relative to all cells)
+   within  5 km of Jamalganj:  1565 cells, middle +0.59, 10-90% -3.3 to +2.9 mm/year (relative to all cells)
+   within 12 km of Jamalganj:  5485 cells, middle +0.39, 10-90% -4.2 to +2.9 mm/year (relative to all cells)
+   first half against second half of the years: correlation 0.94, spread 2.9 and 2.9 mm/year
+BOTH TRACKS: 1151 common 200 m squares
+   as measured: correlation 0.40 (by rank, not disturbed by a few wild squares: 0.43); spread 2.98 and 2.64; difference 2.74 mm/year
+   without tilt: correlation 0.36 (by rank, not disturbed by a few wild squares: 0.43); spread 2.44 and 2.09; difference 2.17 mm/year
+   averaged over 1 km: correlation 0.62; spread 2.53 and 1.67; difference 1.65 mm/year
+   tilt in mm/year per 10 km (east, north): [ 0.59 -2.37] and [-0.71 -1.9 ]
+   0-2 km from Jamalganj: 87 squares, average of both +0.73 +- 0.91 mm/year
+   2-5 km from Jamalganj: 104 squares, average of both +0.65 +- 1.18 mm/year
+   5-12 km from Jamalganj: 413 squares, average of both +1.06 +- 1.25 mm/year
+   12-60 km from Jamalganj: 547 squares, average of both -0.15 +- 1.32 mm/year
+CHANCE TEST: squares where both tracks show more than 1.5 mm/year (1 km averages): same direction 433, opposite direction 28
+PLACES SINKING ON BOTH TRACKS, relative to 2-8 km around: 6   (mm/year: T041A, T150D | using only images since 2017 | cells)
+   25.0934N 91.2002E  -8.8, -2.5 | -8.9, -2.6 | 19, 43 | 11 km from Jamalganj
+   25.0324N 91.3894E  -5.7, -3.7 | -5.1, -3.6 | 7, 18 | 16 km from Jamalganj
+   25.0812N 91.2380E  -5.1, -2.8 | -5.2, -2.8 | 19, 14 | 9 km from Jamalganj
+   25.0632N 91.3989E  -2.6, -4.5 | -2.6, -4.6 | 201, 211 | 18 km from Jamalganj
+   25.0891N 91.2915E  -2.2, -3.5 | -2.3, -3.4 | 29, 13 | 11 km from Jamalganj
+   25.0985N 91.1704E  -2.5, -2.0 | -2.4, -2.0 | 103, 59 | 13 km from Jamalganj
+Sunamganj town (cells within 1.5 km, relative to 2.5-8 km around): T041A -2.35, T150D -3.07 mm/year; since 2017 -2.43, -3.09; cells 782, 786
+Jamalganj (cells within 1.5 km, relative to 2.5-8 km around): T041A -0.28, T150D +0.37 mm/year; since 2017 -0.33, +0.31; cells 522, 524

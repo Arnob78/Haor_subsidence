@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Relative subsidence of Sunamganj town in the Bangladesh haor wetlands from Sentinel-1, 2014-2026: code and data"
+version: 1.0.0
+authors:
+  - {family-names: Bormudoi, given-names: Arnob, orcid: "https://orcid.org/0000-0003-3669-4916"}
+  - {family-names: Nagai, given-names: Masahiko, orcid: "https://orcid.org/0000-0002-0625-762X"}
